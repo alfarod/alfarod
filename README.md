@@ -1,6 +1,6 @@
 # Damián Alfaro
 
-Desarrollador Full Stack. Trabajo en desarrollo web desde 2005 y, desde 2007, como Full Stack Developer en EducacionIT.
+Full Stack Developer en EducacionIT desde 2007. Desarrollo web desde 2005.
 
 ## Stack principal
 
@@ -10,8 +10,8 @@ Desarrollador Full Stack. Trabajo en desarrollo web desde 2005 y, desde 2007, co
 
 ## Actualmente
 
-- Uso Claude Code en mi flujo de trabajo desde principios de 2026.
-- Desarrollo aplicaciones en distintos lenguajes y plataformas, incluyendo Android (Kotlin y Jetpack Compose).
+- Claude Code en el flujo de trabajo desde principios de 2026.
+- Aplicaciones en distintos lenguajes y plataformas, incluido Android (Kotlin y Jetpack Compose).
 
 ## Contacto
 
